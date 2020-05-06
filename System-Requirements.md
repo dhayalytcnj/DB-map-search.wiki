@@ -17,8 +17,8 @@ In order for the SR Hub Visual Search Module to work, the following stakeholder 
 1. Follow the instructions in the Read Me to set up a database
 2. Using the Database username and password created:
 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Update the "uname, use, pawrd" variables in the YOURPATH/cab-srhub-group-10/code/site/Flask/app.py file.
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Update the "uname, use, pawrd" variables in the YOURPATH/DB-map-search/code/site/Flask/app.py file.
 
-3. Go into the YOURPATH/cab-srhub-group-10/code/site/postgres/DB_setup.sql file
+3. Go into the YOURPATH/DB-map-search/code/site/postgres/DB_setup.sql file
 
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * Update the two copy commands to have your path in them
